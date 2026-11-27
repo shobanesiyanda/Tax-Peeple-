@@ -1,0 +1,29 @@
+{
+  "version": "1.1",
+  "authority": "EOSES and existing stricter project-specific controls",
+  "gate": "scripts/governance/closure_gate.py",
+  "self_test": "python -B scripts/governance/test_closure_gate.py",
+  "phases": [
+    "start",
+    "status",
+    "close"
+  ],
+  "closure_ledger_schema": "eel-closure-1.1",
+  "requirement_states": [
+    "not_started",
+    "in_engineering",
+    "engineered",
+    "integrated",
+    "verified",
+    "accepted"
+  ],
+  "scope_immutable": true,
+  "unchanged_scope_standing_approval": true,
+  "readiness_evidence_required": true,
+  "blockers_orthogonal_to_stage": true,
+  "full_acceptance_input_coverage_required": true,
+  "all_requirements_and_objectives_accepted_for_close": true,
+  "independent_review_required": true,
+  "existing_gates_preserved": true,
+  "local_only": true
+}
