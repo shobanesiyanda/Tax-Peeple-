@@ -1,3 +1,7 @@
+# Engineering continuation
+
+Authorized engineering agents: read PROJECT_EXECUTE.md first. Preserve existing rules and approved scope. No application release is authorized.
+
 # Engineering agent instructions
 
 ## EOSES EEL v1.1 — mandatory engineering closure

@@ -1,0 +1,9 @@
+# Engineering continuity — public-safe operating protocol
+
+This repository is subject to the owner's current engineering governance. This public notice contains no private project architecture, approval records, evidence, credentials or internal tooling.
+
+When an authorized engineering agent receives PROJECT EXECUTE (including Chat, Work or Codex continuation), it must identify the authoritative repository and active engineering branch, read the current owner-approved standard, existing agent instructions and exact checkpoint, and resume rather than recreate work. Preserve approved scope, requirements, source history and applicable native acceptance gates. Map complete engines, dependencies, interfaces and acceptance criteria before expanded implementation. Use large coherent macro batches; internal commits are not new approval milestones. Continue all independent executable work, isolate genuine blockers, record functional deltas and avoid unchanged test loops. Separate source engineering, integration, verification and independent acceptance. No false completion or scope reduction. Report fixed objective/requirement counts, actual accepted results, remaining scope, defects and blockers; checkpoint before handover.
+
+Maintain reproducible builds, dependency and environment identity, security/privacy controls, controlled migrations, test evidence, artifact hashes, backup/restore and operational monitoring as applicable. Independent acceptance and explicit release authorization are mandatory; no automatic release or deployment from this notice.
+
+This governance-only branch does not declare this historical repository to be the active product source, authorize application changes or certify operational adoption. Authorized agents must retrieve the full governing standard and actual project records from their approved private authority. Do not commit private architecture or evidence to this public repository.
