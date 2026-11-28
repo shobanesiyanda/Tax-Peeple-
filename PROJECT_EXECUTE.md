@@ -7,3 +7,7 @@ When an authorized engineering agent receives PROJECT EXECUTE (including Chat, W
 Maintain reproducible builds, dependency and environment identity, security/privacy controls, controlled migrations, test evidence, artifact hashes, backup/restore and operational monitoring as applicable. Independent acceptance and explicit release authorization are mandatory; no automatic release or deployment from this notice.
 
 This governance-only branch does not declare this historical repository to be the active product source, authorize application changes or certify operational adoption. Authorized agents must retrieve the full governing standard and actual project records from their approved private authority. Do not commit private architecture or evidence to this public repository.
+
+
+## EOSES v1.3 — mandatory macro execution
+The owner-approved standard requires allocation of the entire outstanding approved macro, default extra-large/programme-scale (50–99/100+ original objectives where available), no artificial subdivisions, implementation-led work, continued independent executable waves, isolated blockers and evidence-based termination. Report engineering progress separately from formal acceptance against original fixed scope and evidence. Do not stop after an isolated commit or unchanged test run. Resume the same open macro from the authoritative checkpoint. Preserve all prior gates and no automatic release. Public-safe notice only; obtain the full standard from the approved private authority. No private evidence, project IDs or scope are published here.
